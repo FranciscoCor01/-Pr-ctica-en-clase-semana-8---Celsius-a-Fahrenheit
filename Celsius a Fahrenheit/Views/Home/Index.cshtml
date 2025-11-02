@@ -1,0 +1,20 @@
+@{
+    ViewData["Title"] = "Conversor de Temperatura";
+}
+
+<h1>Conversor de Celsius a Fahrenheit</h1>
+
+<form method="post" action="/Home/Convertir">
+    <div class="form-group">
+        <label for="celsius">Temperatura en Celsius:</label>
+        <input type="text" id="celsius" name="celsius" placeholder="Ingrese la temperatura" required />
+    </div>
+    
+    <button type="submit">Convertir</button>
+    
+    @if (ViewBag.Error != null)
+    {
+        <div class="error">@ViewBag.Error</div>
+    }
+</form>
+

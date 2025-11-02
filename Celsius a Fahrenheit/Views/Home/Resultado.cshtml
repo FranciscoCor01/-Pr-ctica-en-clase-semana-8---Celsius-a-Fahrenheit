@@ -1,0 +1,15 @@
+@{
+    ViewData["Title"] = "Resultado de Conversión";
+}
+
+<h1>Resultado de la Conversión</h1>
+
+<div class="result">
+    <p><strong>Temperatura en Celsius:</strong> @ViewBag.Celsius °C</p>
+    <p><strong>Temperatura en Fahrenheit:</strong> @ViewBag.Fahrenheit °F</p>
+</div>
+
+<div style="margin-top: 20px;">
+    <a href="/Home/Index" style="color: #4CAF50; text-decoration: none;">← Volver a convertir otra temperatura</a>
+</div>
+
